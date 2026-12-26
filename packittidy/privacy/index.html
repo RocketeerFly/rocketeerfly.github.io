@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Pack It Tidy</title>
+<link rel="icon" href="../assets/icon.png">
+<!-- One page, all languages: privacy/#en, #de, #vi. No cookies, nothing loaded from other sites. New language: one more <article>, its nav link, its title below. -->
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8ead6; color: #4a3222; font: 17px/1.65 ui-rounded, "SF Pro Rounded", Nunito, system-ui, sans-serif; -webkit-text-size-adjust: 100%; overflow-wrap: break-word; }
+article { max-width: 720px; margin: 0 auto; padding: 32px 20px 56px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+header img { width: 72px; height: 72px; border-radius: 17px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0; text-wrap: balance; }
+@media (max-width: 480px) { header img { width: 60px; height: 60px; } h1 { font-size: 23px; } }
+h2 { font-size: 20px; line-height: 1.3; margin: 32px 0 6px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+nav { margin: 16px 0; }
+nav a, nav b { display: inline-block; padding: 9px 12px 9px 0; }
+a { color: #1f6b43; }
+.date { color: #7a5c45; margin: 2px 0 0; font-size: 15px; }
+.short { background: #fffaf1; border-radius: 16px; padding: 18px 20px 8px; }
+.short h2 { margin-top: 0; }
+.todo { background: #ffd23f; padding: 0 6px; }
+article { display: none; }
+article:target, html:not(.picked) #en { display: block; }
+.back { margin-top: 32px; }
+</style>
+<script>
+var titles = { en: "Privacy Policy – Pack It Tidy", de: "Datenschutzerklärung – Pack It Tidy", vi: "Chính sách quyền riêng tư – Pack It Tidy" };
+function pick() {
+  var want = location.hash.slice(1), lang = titles[want] ? want : want ? "en" : (navigator.languages || [navigator.language]).map(function (l) { return l.slice(0, 2); }).filter(function (l) { return titles[l]; })[0] || "en";
+  if (want !== lang) { location.replace("#" + lang); return; } // comes back here through hashchange
+  document.documentElement.lang = lang; document.documentElement.classList.add("picked"); document.title = titles[lang]; scrollTo(0, 0);
+}
+addEventListener("hashchange", pick); addEventListener("DOMContentLoaded", pick);
+</script>
+</head>
+<body>
+<article id="en" lang="en">
+<header><img src="../assets/icon.png" alt=""><div><h1>Pack It Tidy: Privacy Policy</h1><p class="date">Last updated: December 26, 2026</p></div></header>
+<nav><b>English</b> <a href="#de" lang="de">Deutsch</a> <a href="#vi" lang="vi">Tiếng Việt</a></nav>
+<section class="short"><h2>In short</h2>
+<ul>
+<li>You can play without an account. We never ask for your name, email or phone number.</li>
+<li>The game can record how it is played (levels, items used, play time) under a random ID, so we can make it better.</li>
+<li>In the EU, Iceland, Liechtenstein and Norway, we ask you first. Everywhere, you can switch this off in the game under Settings &gt; “Share play stats”.</li>
+<li>This version has no ads. We do not sell your data or follow you across other apps and websites.</li>
+</ul></section>
+
+<h2>Who we are</h2>
+<p>Pack It Tidy is made by RocketeerFly Studio, an independent game developer in Vietnam (“we”). We are responsible for the data described here. Contact: <a href="mailto:thitruongvo@gmail.com">thitruongvo@gmail.com</a></p>
+
+<h2>What stays on your device</h2>
+<p>Your progress, coins and settings are saved on your device. We do not receive them as a save file. If you use your phone’s backup (such as iCloud or Google backup), a copy may be stored there under your own account.</p>
+
+<h2>Play statistics</h2>
+<p>When play statistics are on, the game sends this information:</p>
+<ul>
+<li>a random ID created by the game. It is not your name, your Apple or Google account, or your advertising ID;</li>
+<li>levels started, won, lost or left, and how long they took;</li>
+<li>items, hints and second chances used, and coins earned and spent;</li>
+<li>when you play, for how long and how often;</li>
+<li>device model, operating system version and game version.</li>
+</ul>
+<p>As with any internet connection, your IP address is visible to the server that receives this. Our analytics provider uses it to estimate an approximate location (country, region, city). The game does not use GPS and does not ask for your location.</p>
+<p>We use these statistics only to understand and improve the game: for example, to find levels that are too hard, or items nobody uses. We do not use them for advertising.</p>
+
+<h2>Your choice</h2>
+<ul>
+<li><b>EU, Iceland, Liechtenstein, Norway:</b> the game asks once, after the first levels. Until you say yes, no statistics ID is stored and no statistics are sent. The legal basis is your consent. The game goes by the country set on your phone, and also asks if it cannot tell.</li>
+<li><b>Other countries:</b> play statistics are on when you start. Where the law requires a legal basis, it is our legitimate interest in improving the game. You can object at any time by switching them off.</li>
+<li><b>Changing your mind:</b> go to Settings &gt; “Share play stats”. When you switch it off, sending stops, and the random ID and any unsent statistics are deleted from your device. Statistics already sent are not deleted by this. The game plays the same either way.</li>
+</ul>
+
+<h2>Who receives the statistics</h2>
+<p>They are sent to GameAnalytics (GameAnalytics Limited, United Kingdom, and GameAnalytics ApS, Denmark), which stores and analyses them for us. GameAnalytics may also create combined statistics that do not identify anyone and use them for its own purposes, such as industry comparisons and improving its services. Read the <a href="https://www.gameanalytics.com/trust/privacy-notice">GameAnalytics privacy notice</a>.</p>
+<p>GameAnalytics uses servers in the United States, and we view the results in Vietnam. For transfers out of the EU and the UK, GameAnalytics states that it relies on adequacy decisions or standard contractual clauses.</p>
+<p>We do not sell your data. We would share it with authorities only if the law required us to.</p>
+
+<h2>How long it is kept</h2>
+<p>According to GameAnalytics, individual events are kept for up to 12 months, and a shortened form of the IP address for up to 30 days. Summaries made from the events may be kept longer.</p>
+
+<h2>Apple and Google</h2>
+<p>You get the game from an app store, which handles your data under its own privacy policy. If you allow it in your phone’s settings, the store may share crash reports and usage figures with us. If you test the game through TestFlight, Apple also passes on crash reports and any feedback you send.</p>
+
+<h2>Children</h2>
+<p>The game is made for a general audience, and we do not knowingly collect names or contact details from children. If you are too young to agree to play statistics yourself in your country, please ask a parent or guardian, or choose “No, thanks”. Parents can switch play statistics off in Settings at any time, and can write to us with questions.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have the right to see, correct, delete or receive your data, to restrict or object to its use, and to withdraw your consent at any time. Write to us at the address above. We do not know your name, so we may be unable to tell which statistics are yours. You can also complain to the data protection authority where you live.</p>
+
+<h2>If you write to us</h2>
+<p>We use your email address and message only to answer you.</p>
+
+<h2>This website</h2>
+<p>This website uses no cookies and no statistics. It is hosted on GitHub Pages, and GitHub may log visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+
+<h2>Changes</h2>
+<p>If the game starts to handle data differently, for example if we add ads, we will update this page and the date at the top first. Where the law requires it, we will ask for your consent again.</p>
+<p class="back"><a href="../#en">Back to the game</a></p>
+</article>
+
+<article id="de" lang="de">
+<header><img src="../assets/icon.png" alt=""><div><h1>Pack It Tidy: Datenschutz&shy;erklärung</h1><p class="date">Stand: 26. Dezember 2026</p></div></header>
+<nav><a href="#en" lang="en">English</a> <b>Deutsch</b> <a href="#vi" lang="vi">Tiếng Việt</a></nav>
+<section class="short"><h2>Kurz gesagt</h2>
+<ul>
+<li>Du kannst ohne Konto spielen. Wir fragen nie nach Name, E-Mail-Adresse oder Telefonnummer.</li>
+<li>Das Spiel kann unter einer zufälligen ID erfassen, wie gespielt wird (Level, benutzte Hilfen, Spielzeit), damit wir es verbessern können.</li>
+<li>In der EU, Island, Liechtenstein und Norwegen fragen wir dich vorher. Überall kannst du es im Spiel unter Einstellungen &gt; „Spieldaten teilen“ ausschalten.</li>
+<li>Diese Version enthält keine Werbung. Wir verkaufen deine Daten nicht und verfolgen dich nicht über andere Apps und Websites hinweg.</li>
+</ul></section>
+
+<h2>Wer wir sind</h2>
+<p>Pack It Tidy wird von RocketeerFly Studio entwickelt, einem unabhängigen Spieleentwickler in Vietnam („wir“). Wir sind für die hier beschriebenen Daten verantwortlich. Kontakt: <a href="mailto:thitruongvo@gmail.com">thitruongvo@gmail.com</a></p>
+
+<h2>Was auf deinem Gerät bleibt</h2>
+<p>Fortschritt, Münzen und Einstellungen werden auf deinem Gerät gespeichert. Wir erhalten diesen Spielstand nicht. Wenn du die Datensicherung deines Telefons nutzt (etwa iCloud oder Google), kann dort eine Kopie unter deinem eigenen Konto liegen.</p>
+
+<h2>Spieldaten</h2>
+<p>Wenn das Teilen der Spieldaten eingeschaltet ist, sendet das Spiel:</p>
+<ul>
+<li>eine zufällige ID, die das Spiel erzeugt. Sie ist weder dein Name noch dein Apple- oder Google-Konto noch deine Werbe-ID;</li>
+<li>begonnene, geschaffte, verlorene oder abgebrochene Level und deren Dauer;</li>
+<li>benutzte Hilfen, Tipps und zweite Chancen sowie verdiente und ausgegebene Münzen;</li>
+<li>wann, wie lange und wie oft du spielst;</li>
+<li>Gerätemodell, Version des Betriebssystems und Version des Spiels.</li>
+</ul>
+<p>Wie bei jeder Internetverbindung sieht der empfangende Server deine IP-Adresse. Unser Analysedienst schätzt daraus deinen ungefähren Standort (Land, Region, Stadt). Das Spiel nutzt kein GPS und fragt nicht nach deinem Standort.</p>
+<p>Wir nutzen die Spieldaten nur, um das Spiel zu verstehen und zu verbessern, zum Beispiel um zu schwere Level oder nie benutzte Hilfen zu finden. Wir nutzen sie nicht für Werbung.</p>
+
+<h2>Deine Wahl</h2>
+<ul>
+<li><b>EU, Island, Liechtenstein, Norwegen:</b> Das Spiel fragt einmal, nach den ersten Leveln. Bevor du zustimmst, wird keine ID für Spieldaten gespeichert und es werden keine Spieldaten gesendet. Rechtsgrundlage ist deine Einwilligung. Entscheidend ist das Land, das auf deinem Telefon eingestellt ist. Ist es nicht erkennbar, fragt das Spiel ebenfalls.</li>
+<li><b>Andere Länder:</b> Das Teilen der Spieldaten ist zu Beginn eingeschaltet. Wo das Gesetz eine Rechtsgrundlage verlangt, ist es unser berechtigtes Interesse, das Spiel zu verbessern. Du kannst jederzeit widersprechen, indem du es ausschaltest.</li>
+<li><b>Meinung geändert?</b> Gehe zu Einstellungen &gt; „Spieldaten teilen“. Beim Ausschalten endet das Senden, und die zufällige ID sowie noch nicht gesendete Daten werden von deinem Gerät gelöscht. Bereits gesendete Daten werden dadurch nicht gelöscht. Das Spiel funktioniert in beiden Fällen gleich.</li>
+</ul>
+
+<h2>Wer die Spieldaten erhält</h2>
+<p>Sie gehen an GameAnalytics (GameAnalytics Limited, Vereinigtes Königreich, und GameAnalytics ApS, Dänemark). GameAnalytics speichert und analysiert sie für uns. GameAnalytics kann daraus außerdem zusammengefasste Statistiken erstellen, die niemanden identifizieren, und sie für eigene Zwecke nutzen, etwa für Branchenvergleiche und zur Verbesserung seiner Dienste. Mehr dazu in der <a href="https://www.gameanalytics.com/trust/privacy-notice">Datenschutzerklärung von GameAnalytics (Englisch)</a>.</p>
+<p>GameAnalytics nutzt Server in den USA, und wir sehen die Ergebnisse in Vietnam ein. Für Übermittlungen aus der EU und dem Vereinigten Königreich stützt sich GameAnalytics nach eigenen Angaben auf Angemessenheitsbeschlüsse oder Standardvertragsklauseln.</p>
+<p>Wir verkaufen deine Daten nicht. An Behörden geben wir sie nur weiter, wenn uns das Gesetz dazu verpflichtet.</p>
+
+<h2>Wie lange die Daten gespeichert werden</h2>
+<p>Laut GameAnalytics werden einzelne Ereignisse bis zu 12 Monate und eine gekürzte Form der IP-Adresse bis zu 30 Tage gespeichert. Daraus erstellte Zusammenfassungen können länger gespeichert werden.</p>
+
+<h2>Apple und Google</h2>
+<p>Du beziehst das Spiel über einen App-Store, der deine Daten nach seiner eigenen Datenschutzerklärung verarbeitet. Wenn du es in den Einstellungen deines Telefons erlaubst, kann der Store Absturzberichte und Nutzungszahlen an uns weitergeben. Testest du das Spiel über TestFlight, leitet Apple uns auch Absturzberichte und dein Feedback weiter.</p>
+
+<h2>Kinder</h2>
+<p>Das Spiel richtet sich an ein allgemeines Publikum, und wir erfassen wissentlich keine Namen oder Kontaktdaten von Kindern. Wenn du in deinem Land zu jung bist, um dem Teilen der Spieldaten selbst zuzustimmen, frage bitte deine Eltern oder wähle „Nein, danke“. Eltern können das Teilen jederzeit in den Einstellungen ausschalten und uns bei Fragen schreiben.</p>
+
+<h2>Deine Rechte</h2>
+<p>Je nach Wohnort hast du das Recht auf Auskunft, Berichtigung, Löschung und Übertragung deiner Daten, auf Einschränkung der Verarbeitung und auf Widerspruch. Eine Einwilligung kannst du jederzeit widerrufen. Schreibe uns dazu an die Adresse oben. Da wir deinen Namen nicht kennen, können wir möglicherweise nicht feststellen, welche Daten von dir stammen. Du kannst dich auch bei der Datenschutzbehörde an deinem Wohnort beschweren.</p>
+
+<h2>Wenn du uns schreibst</h2>
+<p>Wir nutzen deine E-Mail-Adresse und Nachricht nur, um dir zu antworten.</p>
+
+<h2>Diese Website</h2>
+<p>Diese Website verwendet keine Cookies und keine Statistik. Sie liegt bei GitHub Pages. GitHub kann aus Sicherheitsgründen die IP-Adressen der Besucher protokollieren. Siehe die <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub (Englisch)</a>.</p>
+
+<h2>Änderungen</h2>
+<p>Wenn das Spiel Daten anders verarbeitet, etwa weil wir Werbung einbauen, aktualisieren wir vorher diese Seite und das Datum oben. Wo das Gesetz es verlangt, fragen wir dich erneut um deine Einwilligung.</p>
+<p>Diese Übersetzung dient dem besseren Verständnis. Bei Unterschieden gilt die <a href="#en">englische Fassung</a>, soweit das Gesetz nichts anderes vorsieht.</p>
+<p class="back"><a href="../#de">Zurück zum Spiel</a></p>
+</article>
+
+<article id="vi" lang="vi">
+<header><img src="../assets/icon.png" alt=""><div><h1>Pack It Tidy: Chính sách quyền riêng tư</h1><p class="date">Cập nhật: 26/12/2026</p></div></header>
+<nav><a href="#en" lang="en">English</a> <a href="#de" lang="de">Deutsch</a> <b>Tiếng Việt</b></nav>
+<section class="short"><h2>Tóm tắt</h2>
+<ul>
+<li>Bạn chơi không cần tài khoản. Chúng tôi không bao giờ hỏi tên, email hay số điện thoại.</li>
+<li>Game có thể ghi lại cách chơi (màn chơi, vật phẩm đã dùng, thời gian chơi) dưới một mã ngẫu nhiên để chúng tôi làm game hay hơn.</li>
+<li>Ở EU, Iceland, Liechtenstein và Na Uy, chúng tôi hỏi bạn trước. Ở mọi nơi, bạn có thể tắt trong game tại Cài đặt &gt; “Chia sẻ số liệu chơi”.</li>
+<li>Phiên bản này không có quảng cáo. Chúng tôi không bán dữ liệu và không theo dõi bạn trên ứng dụng hay trang web khác.</li>
+</ul></section>
+
+<h2>Chúng tôi là ai</h2>
+<p>Pack It Tidy do RocketeerFly Studio, một nhà phát triển game độc lập tại Việt Nam (“chúng tôi”), thực hiện. Chúng tôi chịu trách nhiệm về dữ liệu nêu ở đây. Liên hệ: <a href="mailto:thitruongvo@gmail.com">thitruongvo@gmail.com</a></p>
+
+<h2>Những gì nằm lại trên máy bạn</h2>
+<p>Tiến độ, xu và cài đặt được lưu trên máy bạn. Chúng tôi không nhận bản lưu này. Nếu bạn dùng tính năng sao lưu của điện thoại (như iCloud hoặc Google), một bản sao có thể nằm trong tài khoản của chính bạn.</p>
+
+<h2>Số liệu chơi</h2>
+<p>Khi mục chia sẻ số liệu chơi đang bật, game gửi:</p>
+<ul>
+<li>một mã ngẫu nhiên do game tạo ra. Mã này không phải tên, tài khoản Apple hay Google, hoặc mã quảng cáo của bạn;</li>
+<li>các màn đã bắt đầu, thắng, thua hoặc bỏ dở, và thời gian chơi từng màn;</li>
+<li>vật phẩm, gợi ý và lượt hồi sinh đã dùng, xu nhận được và đã tiêu;</li>
+<li>bạn chơi lúc nào, bao lâu và bao nhiêu lần;</li>
+<li>kiểu máy, phiên bản hệ điều hành và phiên bản game.</li>
+</ul>
+<p>Như mọi kết nối internet, máy chủ nhận dữ liệu sẽ thấy địa chỉ IP của bạn. Dịch vụ thống kê dùng địa chỉ này để ước lượng vị trí gần đúng (quốc gia, vùng, thành phố). Game không dùng GPS và không xin quyền vị trí.</p>
+<p>Chúng tôi chỉ dùng số liệu này để hiểu và cải thiện game, ví dụ tìm màn quá khó hoặc vật phẩm không ai dùng. Chúng tôi không dùng số liệu này cho quảng cáo.</p>
+
+<h2>Lựa chọn của bạn</h2>
+<ul>
+<li><b>EU, Iceland, Liechtenstein, Na Uy:</b> game hỏi một lần, sau vài màn đầu. Khi bạn chưa đồng ý, game không lưu mã thống kê và không gửi số liệu nào. Cơ sở pháp lý là sự đồng ý của bạn. Game dựa vào quốc gia đặt trên điện thoại, và cũng hỏi nếu không xác định được.</li>
+<li><b>Nơi khác:</b> mục này bật sẵn khi bạn bắt đầu chơi. Nơi luật yêu cầu cơ sở pháp lý, đó là lợi ích chính đáng của chúng tôi trong việc cải thiện game. Bạn có thể phản đối bất cứ lúc nào bằng cách tắt đi.</li>
+<li><b>Đổi ý:</b> vào Cài đặt &gt; “Chia sẻ số liệu chơi”. Khi tắt, game ngừng gửi, đồng thời xóa mã ngẫu nhiên và số liệu chưa gửi trên máy bạn. Số liệu đã gửi không bị xóa theo. Dù bật hay tắt, game vẫn chơi như nhau.</li>
+</ul>
+
+<h2>Ai nhận số liệu</h2>
+<p>Số liệu được gửi tới GameAnalytics (GameAnalytics Limited, Vương quốc Anh, và GameAnalytics ApS, Đan Mạch) để lưu trữ và phân tích cho chúng tôi. GameAnalytics cũng có thể tạo số liệu tổng hợp không nhận dạng ai và dùng cho mục đích riêng, như so sánh trong ngành và cải thiện dịch vụ. Xem <a href="https://www.gameanalytics.com/trust/privacy-notice">thông báo quyền riêng tư của GameAnalytics (tiếng Anh)</a>.</p>
+<p>GameAnalytics dùng máy chủ tại Hoa Kỳ, còn chúng tôi xem kết quả tại Việt Nam. Khi chuyển dữ liệu ra ngoài EU và Vương quốc Anh, GameAnalytics cho biết họ dựa trên quyết định công nhận mức bảo vệ tương đương hoặc điều khoản hợp đồng tiêu chuẩn.</p>
+<p>Chúng tôi không bán dữ liệu của bạn. Chúng tôi chỉ cung cấp cho cơ quan chức năng khi luật bắt buộc.</p>
+
+<h2>Lưu trong bao lâu</h2>
+<p>Theo GameAnalytics, từng sự kiện được lưu tối đa 12 tháng, và dạng rút gọn của địa chỉ IP được lưu tối đa 30 ngày. Số liệu tổng hợp từ các sự kiện có thể được lưu lâu hơn.</p>
+
+<h2>Apple và Google</h2>
+<p>Bạn tải game từ cửa hàng ứng dụng, nơi xử lý dữ liệu của bạn theo chính sách riêng của họ. Nếu bạn cho phép trong cài đặt điện thoại, cửa hàng có thể chia sẻ báo cáo lỗi và số liệu sử dụng với chúng tôi. Nếu bạn thử game qua TestFlight, Apple cũng chuyển cho chúng tôi báo cáo lỗi và góp ý bạn gửi.</p>
+
+<h2>Trẻ em</h2>
+<p>Game dành cho mọi đối tượng nói chung, và chúng tôi không cố ý thu thập tên hay thông tin liên hệ của trẻ em. Nếu theo luật nơi bạn sống, bạn còn quá nhỏ để tự đồng ý chia sẻ số liệu, hãy hỏi cha mẹ hoặc người giám hộ, hoặc chọn “Không”. Cha mẹ có thể tắt mục này trong Cài đặt bất cứ lúc nào, và có thể viết thư cho chúng tôi khi cần hỏi.</p>
+
+<h2>Quyền của bạn</h2>
+<p>Tùy nơi bạn sống, bạn có thể có quyền xem, sửa, xóa hoặc nhận dữ liệu của mình, hạn chế hoặc phản đối việc sử dụng, và rút lại sự đồng ý bất cứ lúc nào. Hãy viết tới địa chỉ ở trên. Vì chúng tôi không biết tên bạn, có thể chúng tôi không xác định được số liệu nào là của bạn. Bạn cũng có thể khiếu nại tới cơ quan bảo vệ dữ liệu nơi bạn sống.</p>
+
+<h2>Khi bạn viết thư cho chúng tôi</h2>
+<p>Chúng tôi chỉ dùng địa chỉ email và nội dung thư để trả lời bạn.</p>
+
+<h2>Trang web này</h2>
+<p>Trang web này không dùng cookie và không đo người xem. Trang đặt trên GitHub Pages, và GitHub có thể ghi lại địa chỉ IP của người xem vì lý do bảo mật. Xem <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">chính sách quyền riêng tư của GitHub (tiếng Anh)</a>.</p>
+
+<h2>Thay đổi</h2>
+<p>Nếu game xử lý dữ liệu theo cách khác, ví dụ khi thêm quảng cáo, chúng tôi sẽ cập nhật trang này và ngày ở trên trước. Nơi luật yêu cầu, chúng tôi sẽ hỏi lại sự đồng ý của bạn.</p>
+<p>Bản dịch này giúp bạn dễ đọc. Nếu có khác biệt, <a href="#en">bản tiếng Anh</a> được áp dụng, trừ khi luật quy định khác.</p>
+<p class="back"><a href="../#vi">Về trang game</a></p>
+</article>
+</body>
+</html>

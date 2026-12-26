@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack It Tidy: a cozy tidying puzzle for iPhone and iPad</title>
+<meta name="description" content="Tap the items on top of the pile, pack three of a kind into each box and watch a messy home turn cozy again. No timer.">
+<meta property="og:title" content="Pack It Tidy">
+<meta property="og:description" content="Tidy a messy home, one cozy corner at a time.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rocketeerfly.github.io/packittidy/">
+<meta property="og:image" content="https://rocketeerfly.github.io/packittidy/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<!-- Languages: #en, #de, #vi (texts at the bottom of this file). No cookies, nothing loaded from other sites. -->
+<style>
+@font-face { font-family: "Nunito Black"; src: url(assets/nunito-black.ttf) format("truetype"); font-weight: 900; font-display: swap; }
+:root { color-scheme: light; --ink: #4a3222; --wood: #6b4a33; --peach: #fbdcb9; --cream: #fff8ec; --leaf: #cfe3a6; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--peach); color: var(--ink); font: 18px/1.55 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, .name { font-family: "Nunito Black", ui-rounded, system-ui, sans-serif; font-weight: 900; line-height: 1.12; margin: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #1f6b43; outline-offset: 3px; border-radius: 8px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 18px; }
+.name { display: flex; align-items: center; gap: 12px; font-size: 21px; }
+.name img { width: 44px; height: 44px; border-radius: 10px; }
+.langs { display: flex; font-size: 16px; }
+.langs a { padding: 10px 8px; text-decoration: none; }
+.langs a[aria-current] { font-weight: 700; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+
+.hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 80px; }
+.hero h1 { font-size: clamp(38px, 5.2vw, 64px); }
+.lead { font-size: 21px; margin: 20px 0 28px; max-width: 30em; }
+.get { display: inline-block; border-radius: 10px; }
+.get img { height: 60px; width: auto; }
+.calm { margin-top: 20px; max-width: 30em; }
+.screen { position: relative; justify-self: center; width: min(100%, 372px, calc((100vh - 200px) * .5625)); min-width: 270px; }
+.screen video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border: 8px solid var(--wood); border-radius: 34px; background: var(--wood); box-shadow: 0 12px 0 rgba(107, 74, 51, .22); }
+.cat { position: absolute; width: 20%; right: 9%; bottom: calc(100% - 12px); }
+.play { position: absolute; left: 0; right: 0; bottom: -26px; display: flex; justify-content: center; gap: 10px; }
+.play button { font: inherit; font-size: 16px; font-weight: 700; color: #fff; background: #23734a; border: 0; border-radius: 24px; min-height: 48px; padding: 0 20px; box-shadow: 0 4px 0 #17502f; cursor: pointer; }
+.play button:active { transform: translateY(3px); box-shadow: 0 1px 0 #17502f; }
+
+.places { background: var(--leaf); padding: 72px 0 88px; }
+.places h2, .party h2 { font-size: clamp(30px, 4vw, 46px); }
+.places h2 { max-width: 16em; }
+.trail { list-style: none; margin: 24px 0 0; padding: 0; }
+.trail li { display: grid; grid-template-columns: 330px 1fr; gap: 48px; align-items: center; width: min(100%, 760px); position: relative; }
+.trail li:nth-child(even) { margin-left: auto; grid-template-columns: 1fr 330px; }
+.trail li:nth-child(even) .spot { order: 2; }
+.trail li + li { margin-top: -28px; }
+.spot { position: relative; padding: 0 0 12px; }
+.spot .room { width: 290px; height: 290px; object-fit: contain; margin: 0 auto; }
+.spot .host { position: absolute; height: 150px; bottom: 0; right: 0; }
+.trail li:nth-child(even) .host { right: auto; left: 0; }
+.trail h3 { font-size: 28px; margin-bottom: 6px; }
+
+.party { background: linear-gradient(#ffe9c2, #ffd9a0); text-align: center; overflow: hidden; }
+.party .lights { width: 100%; max-width: 900px; margin: 0 auto; }
+.party p { margin: 14px auto 26px; max-width: 32em; }
+.guests { display: flex; justify-content: center; align-items: flex-end; margin-top: 48px; background: linear-gradient(transparent 72%, #a9cd76 72%); padding: 0 12px 18px; }
+.guests img { height: clamp(84px, 17vw, 214px); width: auto; margin: 0 -4px; }
+.guests .small { height: clamp(58px, 11vw, 140px); }
+
+footer { background: #a9cd76; padding: 20px 0 36px; font-size: 16px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 4px 26px; align-items: center; }
+footer a { padding: 10px 0; }
+footer small { flex-basis: 100%; font-size: 14px; }
+
+@media (max-width: 820px) {
+  .wrap { padding: 0 20px; }
+  .bar { padding-top: 12px; }
+  .langs { font-size: 15px; } .langs a { padding: 10px 6px; }
+  .hero { grid-template-columns: 1fr; gap: 96px; padding-top: 28px; padding-bottom: 72px; text-align: center; }
+  .hero h1 { font-size: clamp(33px, 9.4vw, 52px); }
+  .lead { font-size: 18px; margin: 14px auto 20px; }
+  .calm { margin: 14px auto 0; }
+  .screen { width: min(78vw, 340px); }
+  .places { padding: 56px 0 64px; }
+  .trail li, .trail li + li, .trail li:nth-child(even) { grid-template-columns: 1fr; gap: 4px; margin: 28px auto 0; max-width: 340px; text-align: center; }
+  .trail li:nth-child(even) .spot { order: 0; }
+  .spot .room { width: 250px; height: 250px; } .spot .host { height: 128px; }
+  .guests img { margin: 0 -7px; }
+}
+@media (max-width: 400px) { .name span { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap bar">
+  <div class="name"><img src="assets/icon.png" alt="Pack It Tidy" width="44" height="44"><span>Pack It Tidy</span></div>
+  <nav class="langs" aria-label="Language"><a href="#en" lang="en">English</a><a href="#de" lang="de">Deutsch</a><a href="#vi" lang="vi">Tiếng Việt</a></nav>
+</div>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <h1 data-t="title">Tidy a messy home, one cozy corner at a time</h1>
+    <p class="lead" data-t="lead">Tap the items on top of the pile, pack three of a kind into each box and watch it get taped shut.</p>
+    <a class="get" href="https://apps.apple.com/us/app/pack-it-tidy/id6851407525"><img class="badge" src="assets/badge-en.svg" alt="Download on the App Store" width="180" height="60"></a>
+    <p class="calm" data-t="calm">No timer. Every level is checked to be solvable.</p>
+  </div>
+  <div class="screen">
+    <img class="cat" src="assets/cat.webp" alt="" width="246" height="300">
+    <video id="film" src="assets/trailer.mp4" poster="assets/trailer.jpg" autoplay muted loop playsinline preload="auto" width="720" height="1280" data-l="film" aria-label="Pack It Tidy trailer"></video>
+    <div class="play"><button id="sound" type="button">Sound on</button><button id="pause" type="button">Pause</button></div>
+  </div>
+</section>
+
+<section class="places">
+  <div class="wrap">
+    <h2 data-t="places">Start at home, then help the neighbors</h2>
+    <ul class="trail">
+      <li><div class="spot"><img class="room" src="assets/kitchen.webp" alt="" loading="lazy"><img class="host" src="assets/bear.webp" alt="" loading="lazy"></div><div><h3 data-t="p1">Bear’s house</h3><p data-t="d1">Bear is planning a big party. First, the kitchen, bathroom, kids room and study need tidying.</p></div></li>
+      <li><div class="spot"><img class="room" src="assets/farm.webp" alt="" loading="lazy"><img class="host" src="assets/rabbit.webp" alt="" loading="lazy"></div><div><h3 data-t="p2">Rabbit’s garden</h3><p data-t="d2">Sort the fruit while more keeps falling from the tree.</p></div></li>
+      <li><div class="spot"><img class="room" src="assets/boat.webp" alt="" loading="lazy"><img class="host" src="assets/otter.webp" alt="" loading="lazy"></div><div><h3 data-t="p3">Otter’s fishing boat</h3><p data-t="d3">The net burst. Untangle it and sort the catch.</p></div></li>
+      <li><div class="spot"><img class="room" src="assets/bakery.webp" alt="" loading="lazy"><img class="host" src="assets/fox.webp" alt="" loading="lazy"></div><div><h3 data-t="p4">Fox’s bakery</h3><p data-t="d4">Fill gift boxes with three different treats.</p></div></li>
+      <li><div class="spot"><img class="room" src="assets/station.webp" alt="" loading="lazy"><img class="host" src="assets/penguin.webp" alt="" loading="lazy"></div><div><h3 data-t="p5">Penguin’s train station</h3><p data-t="d5">Open the suitcases to find what you need.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="party">
+  <img class="lights" src="assets/lights.webp" alt="" loading="lazy">
+  <div class="wrap">
+    <h2 data-t="party">Everyone’s coming to the party!</h2>
+    <p data-t="end">Take a small break, tidy a little corner, and feel better.</p>
+    <a class="get" href="https://apps.apple.com/us/app/pack-it-tidy/id6851407525"><img class="badge" src="assets/badge-en.svg" alt="Download on the App Store" width="180" height="60"></a>
+  </div>
+  <div class="guests"><img src="assets/rabbit.webp" alt="" loading="lazy"><img src="assets/fox.webp" alt="" loading="lazy"><img src="assets/bear.webp" alt="" loading="lazy"><img src="assets/cake.webp" alt="" loading="lazy"><img src="assets/penguin.webp" alt="" loading="lazy"><img src="assets/otter.webp" alt="" loading="lazy"><img class="small" src="assets/cat.webp" alt="" loading="lazy"></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 RocketeerFly Studio</span>
+  <a id="privacy" href="privacy/" data-t="privacy">Privacy Policy</a>
+  <a href="mailto:thitruongvo@gmail.com" data-t="contact">Contact</a>
+  <small data-t="legal">Apple, the Apple logo and App Store are trademarks of Apple Inc.</small>
+</div></footer>
+
+<script>
+var T = {
+  en: { page: document.title, badge: "Download on the App Store", film: "Pack It Tidy trailer", on: "Sound on", off: "Sound off", play: "Play", pause: "Pause" },
+  de: { page: "Pack It Tidy: ein gemütliches Aufräum-Puzzle für iPhone und iPad", badge: "Laden im App Store", film: "Trailer von Pack It Tidy", on: "Ton an", off: "Ton aus", play: "Abspielen", pause: "Pause",
+    title: "Räum ein chaotisches Zuhause auf, Ecke für Ecke", lead: "Tippe auf die obersten Dinge im Stapel, packe je drei gleiche in eine Kiste und sieh zu, wie sie zugeklebt wird.", calm: "Kein Timer. Jedes Level ist geprüft lösbar.",
+    places: "Erst das eigene Zuhause, dann die Nachbarn",
+    p1: "Das Haus vom Bären", d1: "Der Bär plant eine große Party. Vorher müssen Küche, Bad, Kinderzimmer und Arbeitszimmer aufgeräumt werden.",
+    p2: "Der Garten vom Hasen", d2: "Sortiere das Obst, während immer mehr vom Baum fällt.",
+    p3: "Das Fischerboot vom Otter", d3: "Das Netz ist gerissen. Entwirre es und sortiere den Fang.",
+    p4: "Die Bäckerei vom Fuchs", d4: "Fülle Geschenkboxen mit drei verschiedenen Leckereien.",
+    p5: "Der Bahnhof vom Pinguin", d5: "Öffne die Koffer und finde, was du brauchst.",
+    party: "Alle kommen zur Party!", end: "Gönn dir eine kleine Pause, räum eine Ecke auf und fühl dich besser.",
+    privacy: "Datenschutzerklärung", contact: "Kontakt", legal: "Apple, das Apple-Logo und App Store sind Marken von Apple Inc." },
+  vi: { page: "Pack It Tidy: game xếp đồ, dọn nhà thư giãn cho iPhone và iPad", badge: "Tải về trên App Store", film: "Trailer Pack It Tidy", on: "Bật tiếng", off: "Tắt tiếng", play: "Phát", pause: "Tạm dừng",
+    title: "Dọn ngôi nhà bừa bộn, từng góc nhỏ ấm cúng", lead: "Chạm vào món đồ trên cùng, xếp ba món giống nhau vào mỗi hộp rồi xem hộp được dán kín.", calm: "Không đếm giờ. Màn nào cũng đã được kiểm tra là giải được.",
+    places: "Dọn nhà mình trước, rồi sang giúp hàng xóm",
+    p1: "Nhà của Gấu", d1: "Gấu muốn mở một bữa tiệc lớn. Trước hết phải dọn bếp, phòng tắm, phòng của bé và phòng học đã.",
+    p2: "Khu vườn của Thỏ", d2: "Phân loại trái cây trong khi trái mới cứ rụng từ trên cây.",
+    p3: "Thuyền cá của Rái Cá", d3: "Lưới bung rồi! Gỡ lưới và phân loại mẻ cá.",
+    p4: "Tiệm bánh của Cáo", d4: "Xếp ba món bánh kẹo khác nhau vào mỗi hộp quà.",
+    p5: "Ga tàu của Chim Cánh Cụt", d5: "Mở vali để tìm món mình cần.",
+    party: "Mọi người cùng đến dự tiệc!", end: "Nghỉ một chút, dọn một góc nhỏ và thấy nhẹ lòng hơn.",
+    privacy: "Chính sách quyền riêng tư", contact: "Liên hệ", legal: "Apple, logo Apple và App Store là nhãn hiệu của Apple Inc." }
+};
+var all = function (s) { return [].slice.call(document.querySelectorAll(s)); }, film = document.getElementById("film"), sound = document.getElementById("sound"), pause = document.getElementById("pause"), lang = "en";
+all("[data-t]").forEach(function (e) { T.en[e.dataset.t] = e.textContent; }); // English lives in the page itself
+
+function pick() {
+  var want = location.hash.slice(1);
+  lang = T[want] ? want : want ? "en" : (navigator.languages || [navigator.language]).map(function (l) { return l.slice(0, 2); }).filter(function (l) { return T[l]; })[0] || "en";
+  var t = T[lang]; document.documentElement.lang = lang; document.title = t.page;
+  all("[data-t]").forEach(function (e) { e.textContent = t[e.dataset.t]; });
+  all(".badge").forEach(function (e) { e.src = "assets/badge-" + lang + ".svg"; e.alt = t.badge; });
+  all(".langs a").forEach(function (e) { if (e.lang === lang) e.setAttribute("aria-current", "true"); else e.removeAttribute("aria-current"); });
+  document.getElementById("privacy").href = "privacy/#" + lang; film.setAttribute("aria-label", t.film); labels();
+}
+function labels() { sound.textContent = film.muted ? T[lang].on : T[lang].off; pause.textContent = film.paused ? T[lang].play : T[lang].pause; }
+
+// Browsers only start a video by themselves without sound, so sound is one tap away and starts the story from the beginning.
+sound.onclick = function () { film.muted = !film.muted; if (!film.muted) film.currentTime = 0; film.play(); };
+pause.onclick = function () { if (film.paused) film.play(); else film.pause(); };
+["play", "pause", "volumechange"].forEach(function (e) { film.addEventListener(e, labels); });
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) { film.autoplay = false; film.pause(); }
+addEventListener("hashchange", pick); pick();
+</script>
+</body>
+</html>
